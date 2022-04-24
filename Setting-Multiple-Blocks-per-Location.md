@@ -38,11 +38,11 @@ Once you've configured and selected your Predicate (1), add it to your new Symbo
 
 ![tutorial6](https://user-images.githubusercontent.com/73716145/164949532-72d02ff5-25b7-482e-b44a-5623c0ca656a.png)
 
-Select any other blocks (1) you want to have the same block options as the original selected block, then change their Symbol to B as well (2).
+Going back to the Symbol tab (4), select any other blocks (1) you want to have the same block options as the original selected block, then change their Symbol to B as well (2).
 
 Once finished, be sure to save your pattern! (3)
 
-![tutorial7](https://user-images.githubusercontent.com/73716145/164949562-39686107-94e0-4ec2-9326-c5501b2b07f1.png)
+![tutorial7](https://user-images.githubusercontent.com/73716145/164951056-890f4ddc-2c01-42c8-b4e7-e72b0038bf7b.png)
 
 Be sure to save the Pattern again! (1)
 
